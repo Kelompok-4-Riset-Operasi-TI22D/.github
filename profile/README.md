@@ -21,7 +21,7 @@ OPTIMASI ALOKASI ANGGARAN PENGELOLAAN SAMPAH KOTA PADANG MENGGUNAKAN METODE TWO-
 
 **Repository:**  
 Repository:  
-https://github.com/Kelompok-4-Riset-Operasi-TI22D/optimazepengelolaansampah 
+https://github.com/Kelompok-4-Riset-Operasi-TI22D/optimaze-pengelolaan-sampah 
 
 **Demo:**  
 Demo:  
